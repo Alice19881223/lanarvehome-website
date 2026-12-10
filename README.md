@@ -8,4 +8,4 @@ Run from the repository root:
 python3 -m http.server 3000
 ```
 
-Open `http://localhost:3000/`. To deploy on static hosting, publish `index.html`, `leopard.html`, `kids.html`, `classic.html`, `festival.html`, `floral.html`, `plush.html`, `style.css`, `home.js` and `assets/home/` together.
+Open `http://localhost:3000/`. To deploy on static hosting, publish `index.html`, `leopard.html`, `kids.html`, `classic.html`, `festival.html`, `floral.html`, `plush.html`, `product.html`, `product.js`, `product-catalog.js`, `style.css`, `home.js` and `assets/home/` together.
